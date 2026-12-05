@@ -29,6 +29,9 @@ Tidak semua orang harus memiliki tujuan yang sama.
 - Apakah kegiatan dan keputusan saya hari ini sudah membantu saya mendekati tujuan tersebut?
 
 Tapi Wajar juga jika kita belum memiliki jawaban yang pasti. Menemukan arah karier adalah sebuah proses, bukan keputusan yang harus selesai hari ini.
+Misal saya di lima tahun kedepan ingin bisa meningkatkan revenue AsaBisa dan Memajukan/tumbuh bersama Asa. Dan diluar itu ingin mulai merintis usaha keluarga dan punya ilmu untuk mengembangkan usaha tersebut.
+Kalau dari temen2 ada yang ingin share sedikit soal rencana atau mimpinya di 5 tahun kedepan....
+Nah dari refleksi ini, kita mulai pahami bahwa jenjang karir itu memang perlu direncanakan.
 
 ### Mengapa karier perlu direncanakan?
 
