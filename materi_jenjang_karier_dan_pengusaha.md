@@ -25,10 +25,10 @@ Mungkin ingin memiliki rumah, membantu orang tua, menjadi ahli pajak, memimpin t
 Tidak semua orang harus memiliki tujuan yang sama.
 
 **Pertanyaan refleksi:**
-- Apa yang ingin saya miliki atau mampu lakukan dalam lima tahun ke depan?
+- Apa yang ingin kita miliki atau ingin kita capai di lima tahun ke depan?
 - Apakah kegiatan dan keputusan saya hari ini sudah membantu saya mendekati tujuan tersebut?
 
-Wajar jika kita belum memiliki jawaban yang pasti. Menemukan arah karier adalah sebuah proses, bukan keputusan yang harus selesai hari ini.
+Tapi Wajar juga jika kita belum memiliki jawaban yang pasti. Menemukan arah karier adalah sebuah proses, bukan keputusan yang harus selesai hari ini.
 
 ### Mengapa karier perlu direncanakan?
 
